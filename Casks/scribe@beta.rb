@@ -1,18 +1,16 @@
 cask "scribe@beta" do
-  version "0.33.0-rc.1"
-  sha256 "333bb85e7122995765789fb8f2ee6350f7a50155c5a033a747047b5d9bbe9543"
+  version "0.35.0"
+  sha256 "3719f4c5ae37bfa0faefd19066e0ec34b562e2846c26d2b878877b4ba79f3304"
 
   url "https://github.com/pranjaltech/homebrew-tools/releases/download/scribe-v#{version}/Scribe-#{version}-aarch64.dmg"
   name "Scribe Beta"
   desc "Turn videos, web pages and X posts into readable articles"
   homepage "https://github.com/pranjaltech/scribe"
 
-  # Runtime system libraries the bundled Python venv loads via
-  # DYLD_FALLBACK_LIBRARY_PATH (see scribe/main.py).
+  # yt-dlp merges video and audio with ffmpeg, and the backend extracts audio
+  # and frames with it (docs/footprint.md says why it stays). PDF export
+  # prints with the system's WebKit, so no PDF libraries are needed.
   depends_on formula: "ffmpeg"
-  depends_on formula: "cairo"
-  depends_on formula: "pango"
-  depends_on formula: "libffi"
   depends_on macos: :sonoma
   depends_on arch: :arm64
 

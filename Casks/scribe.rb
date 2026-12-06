@@ -1,18 +1,16 @@
 cask "scribe" do
-  version "0.32.0"
-  sha256 "0cf9a7a90b8a0cbff078833976120f0f9624e5ae02c62fd9223006ebe4ea7d62"
+  version "0.35.0"
+  sha256 "3719f4c5ae37bfa0faefd19066e0ec34b562e2846c26d2b878877b4ba79f3304"
 
   url "https://github.com/pranjaltech/homebrew-tools/releases/download/scribe-v#{version}/Scribe-#{version}-aarch64.dmg"
   name "Scribe"
-  desc "Video to Article Generator - AI-powered transcription and content creation"
+  desc "Turn videos, web pages and X posts into readable articles"
   homepage "https://github.com/pranjaltech/scribe"
 
-  # Runtime system libraries the bundled Python venv loads via
-  # DYLD_FALLBACK_LIBRARY_PATH (see scribe/main.py).
+  # yt-dlp merges video and audio with ffmpeg, and the backend extracts audio
+  # and frames with it (docs/footprint.md says why it stays). PDF export
+  # prints with the system's WebKit, so no PDF libraries are needed.
   depends_on formula: "ffmpeg"
-  depends_on formula: "cairo"
-  depends_on formula: "pango"
-  depends_on formula: "libffi"
   depends_on macos: :sonoma
   depends_on arch: :arm64
 
@@ -59,14 +57,12 @@ cask "scribe" do
   ]
 
   caveats <<~EOS
-    On first launch Scribe sets up a private Python runtime in
-    ~/Library/Application Support/com.scribe.app/runtime via a bundled `uv`
-    sidecar. The download takes ~60-120s and requires an internet
-    connection; subsequent launches are instant.
+    The first launch, and the first launch after each update, sets Scribe
+    up: about a minute or two, online.
 
-    To wipe and re-bootstrap (e.g. after a corrupted install), use the
-    menu-bar Scribe icon → Reset Scribe runtime… To remove everything Scribe
-    keeps on this Mac, use Remove All Scribe Data… there, or run
-    `brew uninstall --zap scribe`.
+    If Scribe ever won’t start, choose Help ▸ Troubleshooting ▸ Reinstall
+    Scribe’s Helper… (also in the menu-bar icon’s Troubleshooting menu). To
+    remove everything Scribe keeps on this Mac, choose Remove All Scribe
+    Data… there, or run `brew uninstall --zap scribe`.
   EOS
 end
