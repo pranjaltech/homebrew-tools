@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Scribe (beta)</title>
+    <language>en</language>
+    <item>
+      <title>Scribe 0.38.0-rc.1</title>
+      <pubDate>Thu, 17 Dec 2026 13:31:43 +0000</pubDate>
+      <sparkle:version>0.38.0-rc.1</sparkle:version>
+      <sparkle:shortVersionString>0.38.0-rc.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <enclosure url="https://github.com/pranjaltech/homebrew-tools/releases/download/scribe-v0.38.0-rc.1/Scribe-0.38.0-rc.1-aarch64.dmg" length="23032291" type="application/octet-stream" sparkle:edSignature="jGD2emdPjNBMnC14cmacwsPxKgatYPqOJxSpZ+HTACpLm8eUqIzMh5ao5eBfrg/+rg9sFaln58WmzrXEpgJCBw=="></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: eR0Ar8zfBaKz9IBLJ2r0PP1VnnMVRpo2GPxfxCGllIcUcd/r+Og6G0GEbTsIyCzzwbLnczpleD+7rqVEGobOCg==
+length: 1176
+-->
