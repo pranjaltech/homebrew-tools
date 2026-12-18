@@ -1,11 +1,15 @@
 cask "scribe" do
-  version "0.37.0"
-  sha256 "91691b66d6dbf35dc7420dfffeabe6d2f7a6bc489deb0d4d1ab3adedf2125853"
+  version "0.38.0"
+  sha256 "2dc8eabbda9479f75f662b8b14f63d8de52b423936a31167c2b74f8cc76c26df"
 
   url "https://github.com/pranjaltech/homebrew-tools/releases/download/scribe-v#{version}/Scribe-#{version}-aarch64.dmg"
   name "Scribe"
   desc "Turn videos, web pages and X posts into readable articles"
   homepage "https://github.com/pranjaltech/scribe"
+
+  # Scribe updates itself with Sparkle (docs/updates.md), so `brew upgrade`
+  # leaves an installed copy alone; `brew upgrade --greedy` still updates it.
+  auto_updates true
 
   # yt-dlp merges video and audio with ffmpeg, and the backend extracts audio
   # and frames with it (docs/footprint.md says why it stays). PDF export
@@ -25,6 +29,7 @@ cask "scribe" do
   # HTTP cache. docs/storage.md lists every path the app writes.
   zap trash: [
     "~/Library/Application Support/com.scribe.app",
+    # Also holds Sparkle's update downloads (org.sparkle-project.Sparkle).
     "~/Library/Caches/com.scribe.app",
     "~/Library/Logs/Scribe",
     "~/Library/WebKit/com.scribe.app",
