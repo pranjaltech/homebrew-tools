@@ -5,6 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Scribe</title>
     <language>en</language>
     <item>
+      <title>Scribe 0.39.2</title>
+      <pubDate>Sun, 20 Dec 2026 14:29:31 +0000</pubDate>
+      <sparkle:version>0.39.2</sparkle:version>
+      <sparkle:shortVersionString>0.39.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description>&lt;ul&gt;&lt;li&gt;Make "calmer, not louder" advisory, so dark originals keep their honest thumbnail (v0.39.2)&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/pranjaltech/homebrew-tools/releases/download/scribe-v0.39.2/Scribe-0.39.2-aarch64.dmg" length="23095379" type="application/octet-stream" sparkle:edSignature="xOlhuk0QD1DNMRN90giyHZO3EZjSxKLyGoot0yHxi1iZl7kktFG+nFN0BTgW2UvmO4+il0HZamcAS6GmW2+FCg=="></enclosure>
+    </item>
+    <item>
       <title>Scribe 0.39.1</title>
       <pubDate>Sun, 20 Dec 2026 09:50:49 +0000</pubDate>
       <sparkle:version>0.39.1</sparkle:version>
@@ -36,6 +46,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 4TiQj3LgySTI3Ouhpr6faVoo0+rNoeZ73VsXWDoTbATn/pebG1rRyGbUSXCdrz5JL854AZN7gryHROfIzvGDDA==
-length: 2980
+edSignature: 2Lyi6gKU+K7+oykVtruPdht0GvSo2nN1QIw1+hPGYkFFl6siFDDoZ1dsFuXx1UbrYPMPMsn2wDdJtUmZ6DdLDw==
+length: 3827
 -->
