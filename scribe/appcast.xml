@@ -5,6 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Scribe</title>
     <language>en</language>
     <item>
+      <title>Scribe 0.39.1</title>
+      <pubDate>Sun, 20 Dec 2026 09:50:49 +0000</pubDate>
+      <sparkle:version>0.39.1</sparkle:version>
+      <sparkle:shortVersionString>0.39.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description>&lt;ul&gt;&lt;li&gt;Save pages drawn by JavaScript from their description, and name sign-in pages (v0.39.1)&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/pranjaltech/homebrew-tools/releases/download/scribe-v0.39.1/Scribe-0.39.1-aarch64.dmg" length="23096958" type="application/octet-stream" sparkle:edSignature="mGyYHJC9W3uu8pvrtHSTW/EOcqXU5aeF8dq9QRo3908pSYQDtjWRpQuF5Vk7iHwb2ZmqroNEM+fzLPUP8kuuAw=="></enclosure>
+    </item>
+    <item>
       <title>Scribe 0.39.0</title>
       <pubDate>Sun, 20 Dec 2026 09:02:21 +0000</pubDate>
       <sparkle:version>0.39.0</sparkle:version>
@@ -26,6 +36,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: yBPWyjbZwwBUzZbCzFtHCOz5FWHN+9IhT5Ub+hXkj6MFYcX7QeEGFGwC+b0Ed6DTBw0B6keE/i+q8oeJz1mhBQ==
-length: 2137
+edSignature: 4TiQj3LgySTI3Ouhpr6faVoo0+rNoeZ73VsXWDoTbATn/pebG1rRyGbUSXCdrz5JL854AZN7gryHROfIzvGDDA==
+length: 2980
 -->

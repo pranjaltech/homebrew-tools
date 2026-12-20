@@ -5,6 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Scribe (beta)</title>
     <language>en</language>
     <item>
+      <title>Scribe 0.39.1</title>
+      <pubDate>Sun, 20 Dec 2026 09:50:49 +0000</pubDate>
+      <sparkle:version>0.39.1</sparkle:version>
+      <sparkle:shortVersionString>0.39.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description>&lt;ul&gt;&lt;li&gt;Save pages drawn by JavaScript from their description, and name sign-in pages (v0.39.1)&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/pranjaltech/homebrew-tools/releases/download/scribe-v0.39.1/Scribe-0.39.1-aarch64.dmg" length="23096958" type="application/octet-stream" sparkle:edSignature="mGyYHJC9W3uu8pvrtHSTW/EOcqXU5aeF8dq9QRo3908pSYQDtjWRpQuF5Vk7iHwb2ZmqroNEM+fzLPUP8kuuAw=="></enclosure>
+    </item>
+    <item>
       <title>Scribe 0.39.0</title>
       <pubDate>Sun, 20 Dec 2026 09:02:21 +0000</pubDate>
       <sparkle:version>0.39.0</sparkle:version>
@@ -42,17 +52,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
       <enclosure url="https://github.com/pranjaltech/homebrew-tools/releases/download/scribe-v0.38.0-rc.4/Scribe-0.38.0-rc.4-aarch64.dmg" length="23032068" type="application/octet-stream" sparkle:edSignature="s+zDRmk2QdtKn2CFCEVoHm9XQqU7XlgEaEyuMyf/XY7mIs9YdWTJ2iX2FKesTvEEGPsXYs9RV/4UCfw6VA+6Dg=="></enclosure>
     </item>
-    <item>
-      <title>Scribe 0.38.0-rc.3</title>
-      <pubDate>Thu, 17 Dec 2026 14:18:50 +0000</pubDate>
-      <sparkle:version>0.38.0rc.3</sparkle:version>
-      <sparkle:shortVersionString>0.38.0-rc.3</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <enclosure url="https://github.com/pranjaltech/homebrew-tools/releases/download/scribe-v0.38.0-rc.3/Scribe-0.38.0-rc.3-aarch64.dmg" length="23032488" type="application/octet-stream" sparkle:edSignature="VwLBq6IuEmB9EY73p0e/LenxQN5YTNhuHxQIZ897Rqj9qEr1wekPTHeMFnVky3kbnPCLpGcmk28biAzqglLKCQ=="></enclosure>
-    </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: wKJCKA2m6D0Q4qj9t0hAo5hfPm5ZylQ6X+x1+frsPIZWlo3Z0N2xuMBnKe0TbQee8yCoOkQKWPqRRImOYSKfCw==
-length: 4256
+edSignature: eTSU2pCbiEeXS6tkLBxbJFEFNEtEszMBBYnBcAKKEVWX6y0/taKMzQ8Zy9kLycIT6bmPfUp2pLHozVfmFkUTDA==
+length: 4395
 -->
