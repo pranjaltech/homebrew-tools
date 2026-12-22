@@ -5,6 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Scribe (beta)</title>
     <language>en</language>
     <item>
+      <title>Scribe 0.40.0</title>
+      <pubDate>Tue, 22 Dec 2026 09:19:27 +0000</pubDate>
+      <sparkle:version>0.40.0</sparkle:version>
+      <sparkle:shortVersionString>0.40.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description>&lt;ul&gt;&lt;li&gt;Let AI apps on the Mac browse, search and read Scribe articles over MCP (v0.40.0)&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/pranjaltech/homebrew-tools/releases/download/scribe-v0.40.0/Scribe-0.40.0-aarch64.dmg" length="23131046" type="application/octet-stream" sparkle:edSignature="KVe4Q1cCNqh3EdiuSq+mrXehUm8Bed8rvMtSeyLRpbrSg1xz/w4KhDNh5hOv7NymxDXhkForMtZ85d6ykPVtAQ=="></enclosure>
+    </item>
+    <item>
       <title>Scribe 0.39.2</title>
       <pubDate>Sun, 20 Dec 2026 14:29:31 +0000</pubDate>
       <sparkle:version>0.39.2</sparkle:version>
@@ -43,18 +53,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
       <enclosure url="https://github.com/pranjaltech/homebrew-tools/releases/download/scribe-v0.39.0-rc.1/Scribe-0.39.0-rc.1-aarch64.dmg" length="23083489" type="application/octet-stream" sparkle:edSignature="TfDgUQ5A6rO9uU219VAC9gTANaHXRtGp0xpW2o4FLNDGS/a4GHbZa3qetSfYk0j9SoaT6ZYjdUL2VWFDwXObAQ=="></enclosure>
     </item>
-    <item>
-      <title>Scribe 0.38.0</title>
-      <pubDate>Fri, 18 Dec 2026 06:03:21 +0000</pubDate>
-      <sparkle:version>0.38.0</sparkle:version>
-      <sparkle:shortVersionString>0.38.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description>&lt;ul&gt;&lt;li&gt;Update the Mac app by itself with Sparkle (v0.38.0)&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/pranjaltech/homebrew-tools/releases/download/scribe-v0.38.0/Scribe-0.38.0-aarch64.dmg" length="23032514" type="application/octet-stream" sparkle:edSignature="aTwt9IO/99k61qK8YVrxOXZ2xZQHDKzBoOB7hxLgKpE3x1WO9GDO74u7RBXNwz3gY06+nM5PT4BSYwWilfVICg=="></enclosure>
-    </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: FRz0uIqUVEmnn7hzaFsaka3fmoGPqhWaljZJ0/cmNe2cr0qVxwOGFan7pXFPNzvhkvXaQn+d1WrxD8/prpaNDA==
-length: 4538
+edSignature: nMPWtJBq5ShfW9lQl0cGFqVSWmqvP58WCO5PjIQOmZElkMMN//KHv/usDVeUk4NgcYUIj6Bh+KFqXwq0cUl2Bw==
+length: 4568
 -->
