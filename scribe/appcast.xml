@@ -5,6 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Scribe</title>
     <language>en</language>
     <item>
+      <title>Scribe 0.41.1</title>
+      <pubDate>Wed, 23 Dec 2026 05:51:32 +0000</pubDate>
+      <sparkle:version>0.41.1</sparkle:version>
+      <sparkle:shortVersionString>0.41.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description>&lt;ul&gt;&lt;li&gt;Ask for Full Disk Access and the Keychain from Settings, and name macOS's block on browser cookies (v0.41.0)&lt;/li&gt;&lt;li&gt;Release Full Disk Access and Keychain settings (v0.41.1)&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/pranjaltech/homebrew-tools/releases/download/scribe-v0.41.1/Scribe-0.41.1-aarch64.dmg" length="23148457" type="application/octet-stream" sparkle:edSignature="17V9wDBIh/nVFsBSeyjhU2k0NRsDHPxX9IZJZdw7MUBkcLoObW73W0mVLR/pgDDnlOF4dy28FmgR+T+Mb1ScBQ=="></enclosure>
+    </item>
+    <item>
       <title>Scribe 0.41.0</title>
       <pubDate>Tue, 22 Dec 2026 18:30:15 +0000</pubDate>
       <sparkle:version>0.41.0</sparkle:version>
@@ -44,18 +54,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
       <description>&lt;ul&gt;&lt;li&gt;Save pages drawn by JavaScript from their description, and name sign-in pages (v0.39.1)&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/pranjaltech/homebrew-tools/releases/download/scribe-v0.39.1/Scribe-0.39.1-aarch64.dmg" length="23096958" type="application/octet-stream" sparkle:edSignature="mGyYHJC9W3uu8pvrtHSTW/EOcqXU5aeF8dq9QRo3908pSYQDtjWRpQuF5Vk7iHwb2ZmqroNEM+fzLPUP8kuuAw=="></enclosure>
     </item>
-    <item>
-      <title>Scribe 0.39.0</title>
-      <pubDate>Sun, 20 Dec 2026 09:02:21 +0000</pubDate>
-      <sparkle:version>0.39.0</sparkle:version>
-      <sparkle:shortVersionString>0.39.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description>&lt;ul&gt;&lt;li&gt;Store article pictures in Scribe's storage, check every honest thumbnail, and let admins review them (v0.39.0)&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/pranjaltech/homebrew-tools/releases/download/scribe-v0.39.0/Scribe-0.39.0-aarch64.dmg" length="23093544" type="application/octet-stream" sparkle:edSignature="NPN0ZYuC2k033W7J6lZ1Gv6uziYclH8hLJbOQgTneMbaBL8LFzHtdVS1HTfxZvQxJogrVwR/1zqsPewUF5GRBQ=="></enclosure>
-    </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: MJ2qFz5kR0ZT2yeQXgCt50pPlrxCINkkULoz2IEEuzOM2goiVFgw7htYM1M/qE4jWyhv4qxmCGe9CPAU0EweCg==
-length: 4689
+edSignature: JdevZzbH5fyh6sk6LpYrOxQGy/P804mIyR02X8iFAHg/mvho8MxXL3LW0YVtE66cRx52WAst+h277yKC+bSODg==
+length: 4764
 -->
