@@ -5,6 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Scribe</title>
     <language>en</language>
     <item>
+      <title>Scribe 0.42.1</title>
+      <pubDate>Sat, 26 Dec 2026 21:22:55 +0000</pubDate>
+      <sparkle:version>0.42.1</sparkle:version>
+      <sparkle:shortVersionString>0.42.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description>&lt;ul&gt;&lt;li&gt;Mark a thumbnail review run finished only after its log line is written&lt;/li&gt;&lt;li&gt;Show, count and retry every failed video (v0.42.1)&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/pranjaltech/homebrew-tools/releases/download/scribe-v0.42.1/Scribe-0.42.1-aarch64.dmg" length="24016099" type="application/octet-stream" sparkle:edSignature="D9Xdr/f1eDENFFIbP7Ma8/wYv1NGW4tYg15tS8YBTfFfZhvxlZ0SdKCsDNt6YwSHxJkI8nQgo/J0LpvSV6RCBA=="></enclosure>
+    </item>
+    <item>
       <title>Scribe 0.42.0</title>
       <pubDate>Sat, 26 Dec 2026 18:04:10 +0000</pubDate>
       <sparkle:version>0.42.0</sparkle:version>
@@ -44,18 +54,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
       <description>&lt;ul&gt;&lt;li&gt;Let AI apps on the Mac browse, search and read Scribe articles over MCP (v0.40.0)&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/pranjaltech/homebrew-tools/releases/download/scribe-v0.40.0/Scribe-0.40.0-aarch64.dmg" length="23131046" type="application/octet-stream" sparkle:edSignature="KVe4Q1cCNqh3EdiuSq+mrXehUm8Bed8rvMtSeyLRpbrSg1xz/w4KhDNh5hOv7NymxDXhkForMtZ85d6ykPVtAQ=="></enclosure>
     </item>
-    <item>
-      <title>Scribe 0.39.2</title>
-      <pubDate>Sun, 20 Dec 2026 14:29:31 +0000</pubDate>
-      <sparkle:version>0.39.2</sparkle:version>
-      <sparkle:shortVersionString>0.39.2</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description>&lt;ul&gt;&lt;li&gt;Make "calmer, not louder" advisory, so dark originals keep their honest thumbnail (v0.39.2)&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/pranjaltech/homebrew-tools/releases/download/scribe-v0.39.2/Scribe-0.39.2-aarch64.dmg" length="23095379" type="application/octet-stream" sparkle:edSignature="xOlhuk0QD1DNMRN90giyHZO3EZjSxKLyGoot0yHxi1iZl7kktFG+nFN0BTgW2UvmO4+il0HZamcAS6GmW2+FCg=="></enclosure>
-    </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: GpU8NB7UmldC8COVyCperUnpbG1pFCYtVF8STeMMomIAjT2EsBukeBJzA16A7SPn/X9nS+JbpS4AqJRA1D+TAQ==
-length: 4944
+edSignature: +2vJBB3HDmMQ3OEsbAb2NC/JyCR0aWLTrsR94klxyCC9m91XEqQCGZsK5/5rN5WJkT5PEbE1QEHZTx/s5lMPCA==
+length: 4995
 -->
