@@ -5,6 +5,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Scribe (beta)</title>
     <language>en</language>
     <item>
+      <title>Scribe 0.44.0-rc.1</title>
+      <pubDate>Tue, 29 Dec 2026 13:58:09 +0000</pubDate>
+      <sparkle:version>0.44.0rc.1</sparkle:version>
+      <sparkle:shortVersionString>0.44.0-rc.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <enclosure url="https://github.com/pranjaltech/homebrew-tools/releases/download/scribe-v0.44.0-rc.1/Scribe-0.44.0-rc.1-aarch64.dmg" length="25904121" type="application/octet-stream" sparkle:edSignature="PG999/uTW31ab+VdCkaMuryDCd0bAeq3GbCMfuWPiDlthU1bONj76nwTQTZbbZuKx0eodryDBU0Mq4wnxaIKAA=="></enclosure>
+    </item>
+    <item>
       <title>Scribe 0.43.0</title>
       <pubDate>Tue, 29 Dec 2026 05:54:46 +0000</pubDate>
       <sparkle:version>0.43.0</sparkle:version>
@@ -44,18 +53,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
       <description>&lt;ul&gt;&lt;li&gt;Ask for Full Disk Access and the Keychain from Settings, and name macOS's block on browser cookies (v0.41.0)&lt;/li&gt;&lt;li&gt;Release Full Disk Access and Keychain settings (v0.41.1)&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/pranjaltech/homebrew-tools/releases/download/scribe-v0.41.1/Scribe-0.41.1-aarch64.dmg" length="23148457" type="application/octet-stream" sparkle:edSignature="17V9wDBIh/nVFsBSeyjhU2k0NRsDHPxX9IZJZdw7MUBkcLoObW73W0mVLR/pgDDnlOF4dy28FmgR+T+Mb1ScBQ=="></enclosure>
     </item>
-    <item>
-      <title>Scribe 0.41.0</title>
-      <pubDate>Tue, 22 Dec 2026 18:30:15 +0000</pubDate>
-      <sparkle:version>0.41.0</sparkle:version>
-      <sparkle:shortVersionString>0.41.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description>&lt;ul&gt;&lt;li&gt;Full-text article search on D1 for the Library, web reader and MCP (v0.41.0)&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/pranjaltech/homebrew-tools/releases/download/scribe-v0.41.0/Scribe-0.41.0-aarch64.dmg" length="23140445" type="application/octet-stream" sparkle:edSignature="MLROSo2dlzz7rRgbdBOcWivdKbTEYBSyXEZ+wBo67kne4j1jRTfTkJlF7zVREGl2W3lNGHvdYzI6OFz7lIWfCA=="></enclosure>
-    </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: uy1kl2baXxR2huBNl9JlvY2sDKKDNgBoDDsL3NM9QXXXBijb1cK5BPtpwzYoSAdXDCSAzzdgtkm8MHrVRxNrDA==
-length: 5059
+edSignature: e+X42hYhIb1nV3MoqetdxvK6UvutqOklf55fXfIzACf/s7v1wXjozyO6C2OhQRl4OS++iu/TkbAqGZ7znVLQAg==
+length: 4931
 -->

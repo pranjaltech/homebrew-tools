@@ -1,6 +1,6 @@
 cask "scribe@beta" do
-  version "0.43.0"
-  sha256 "a5e50338534f7df3e6174c1b95d9ab6e5afe39e07578f250cca2dc8f0ccb3533"
+  version "0.44.0-rc.1"
+  sha256 "f7589399b4d53c387cf39285e635385b2c9d5610dcd84cea42e82f7350a9d475"
 
   url "https://github.com/pranjaltech/homebrew-tools/releases/download/scribe-v#{version}/Scribe-#{version}-aarch64.dmg"
   name "Scribe Beta"
