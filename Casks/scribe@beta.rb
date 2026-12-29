@@ -1,6 +1,6 @@
 cask "scribe@beta" do
-  version "0.42.1"
-  sha256 "681e843f5bd76dc424ee4d3876ee9a4ece3cf7041062e8074b2353d255015bc8"
+  version "0.43.0"
+  sha256 "a5e50338534f7df3e6174c1b95d9ab6e5afe39e07578f250cca2dc8f0ccb3533"
 
   url "https://github.com/pranjaltech/homebrew-tools/releases/download/scribe-v#{version}/Scribe-#{version}-aarch64.dmg"
   name "Scribe Beta"
@@ -20,8 +20,21 @@ cask "scribe@beta" do
 
   app "Scribe.app"
 
+  # The `scribe` command (docs/cli.md). The link points into the app, so it
+  # follows Sparkle's updates.
+  binary "#{appdir}/Scribe.app/Contents/MacOS/scribe"
+
   # Quit the app before uninstalling.
-  uninstall quit: "com.scribe.app"
+  #
+  # The script removes the link that Scribe ▸ Install Command Line Tool… makes
+  # in /usr/local/bin, and only when it points at this app's command: a file,
+  # or a link to anything else, is another program's. The menu item's usual
+  # place, /opt/homebrew/bin, is the binary stanza's link above.
+  uninstall quit:   "com.scribe.app",
+            script: {
+              executable: "/bin/sh",
+              args:       ["-c", 'link=/usr/local/bin/scribe; [ "$(/usr/bin/readlink "$link")" = "$1" ] && /bin/rm -f "$link"; exit 0', "sh", "#{appdir}/Scribe.app/Contents/MacOS/scribe"],
+            }
 
   # Clean uninstall. Application Support holds settings, state files, X tokens
   # and the provisioned Python runtime; Caches holds the working folder
@@ -62,6 +75,8 @@ cask "scribe@beta" do
   ]
 
   caveats <<~EOS
+    This also installs the `scribe` command. Run `scribe login` to use it.
+
     The first launch, and the first launch after each update, sets Scribe
     up: about a minute or two, online.
 

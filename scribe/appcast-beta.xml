@@ -5,6 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Scribe (beta)</title>
     <language>en</language>
     <item>
+      <title>Scribe 0.43.0</title>
+      <pubDate>Tue, 29 Dec 2026 05:54:46 +0000</pubDate>
+      <sparkle:version>0.43.0</sparkle:version>
+      <sparkle:shortVersionString>0.43.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description>&lt;ul&gt;&lt;li&gt;Let the cloud edit an article, and limit sign-ins to 60 days&lt;/li&gt;&lt;li&gt;Add scribe, a command-line tool for the library (v0.43.0)&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/pranjaltech/homebrew-tools/releases/download/scribe-v0.43.0/Scribe-0.43.0-aarch64.dmg" length="25899396" type="application/octet-stream" sparkle:edSignature="x4+xrBR1Rqf7vsBFgf0j/IDQyPzQh3ghSUmLfJkO4zNOvizmTfl0xQbD6QxUaTLreOTckmT3wTM7DY6sJ4d0BA=="></enclosure>
+    </item>
+    <item>
       <title>Scribe 0.42.1</title>
       <pubDate>Sat, 26 Dec 2026 21:22:55 +0000</pubDate>
       <sparkle:version>0.42.1</sparkle:version>
@@ -44,18 +54,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
       <description>&lt;ul&gt;&lt;li&gt;Full-text article search on D1 for the Library, web reader and MCP (v0.41.0)&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/pranjaltech/homebrew-tools/releases/download/scribe-v0.41.0/Scribe-0.41.0-aarch64.dmg" length="23140445" type="application/octet-stream" sparkle:edSignature="MLROSo2dlzz7rRgbdBOcWivdKbTEYBSyXEZ+wBo67kne4j1jRTfTkJlF7zVREGl2W3lNGHvdYzI6OFz7lIWfCA=="></enclosure>
     </item>
-    <item>
-      <title>Scribe 0.40.0</title>
-      <pubDate>Tue, 22 Dec 2026 09:19:27 +0000</pubDate>
-      <sparkle:version>0.40.0</sparkle:version>
-      <sparkle:shortVersionString>0.40.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description>&lt;ul&gt;&lt;li&gt;Let AI apps on the Mac browse, search and read Scribe articles over MCP (v0.40.0)&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/pranjaltech/homebrew-tools/releases/download/scribe-v0.40.0/Scribe-0.40.0-aarch64.dmg" length="23131046" type="application/octet-stream" sparkle:edSignature="KVe4Q1cCNqh3EdiuSq+mrXehUm8Bed8rvMtSeyLRpbrSg1xz/w4KhDNh5hOv7NymxDXhkForMtZ85d6ykPVtAQ=="></enclosure>
-    </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: FSXGEOMLwYgILjfJk80RRl0yPjK2JOb6kOGyQ/i+z48FQF/Kh2iuZPe24Qo/DzxODr1NXv4+e54ba9OpBbARCg==
-length: 5002
+edSignature: uy1kl2baXxR2huBNl9JlvY2sDKKDNgBoDDsL3NM9QXXXBijb1cK5BPtpwzYoSAdXDCSAzzdgtkm8MHrVRxNrDA==
+length: 5059
 -->
