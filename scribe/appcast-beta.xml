@@ -5,12 +5,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Scribe (beta)</title>
     <language>en</language>
     <item>
+      <title>Scribe 0.44.0</title>
+      <pubDate>Thu, 31 Dec 2026 07:21:29 +0000</pubDate>
+      <sparkle:version>0.44.0</sparkle:version>
+      <sparkle:shortVersionString>0.44.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description>&lt;ul&gt;&lt;li&gt;Save any link as an article close to its source (v0.44.0)&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/pranjaltech/homebrew-tools/releases/download/scribe-v0.44.0/Scribe-0.44.0-aarch64.dmg" length="26018091" type="application/octet-stream" sparkle:edSignature="1SL4oxtU9u2Fgn9A2FOpo8mRROtRb6imI1cTyop6HILd5Jqi3AFSHRXaRiPp2UWHuMm2Ene+oeZVWoJp847bCQ=="></enclosure>
+    </item>
+    <item>
       <title>Scribe 0.44.0-rc.1</title>
       <pubDate>Tue, 29 Dec 2026 13:58:09 +0000</pubDate>
       <sparkle:version>0.44.0rc.1</sparkle:version>
       <sparkle:shortVersionString>0.44.0-rc.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <sparkle:minimumAutoupdateVersion>0.44.0rc.1</sparkle:minimumAutoupdateVersion>
       <enclosure url="https://github.com/pranjaltech/homebrew-tools/releases/download/scribe-v0.44.0-rc.1/Scribe-0.44.0-rc.1-aarch64.dmg" length="25904121" type="application/octet-stream" sparkle:edSignature="PG999/uTW31ab+VdCkaMuryDCd0bAeq3GbCMfuWPiDlthU1bONj76nwTQTZbbZuKx0eodryDBU0Mq4wnxaIKAA=="></enclosure>
     </item>
     <item>
@@ -43,18 +54,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
       <description>&lt;ul&gt;&lt;li&gt;Make honest thumbnail evals cheap: reuse pictures, low quality drafts, one model by default&lt;/li&gt;&lt;li&gt;Serve the desktop library list from the Cloud Function&lt;/li&gt;&lt;li&gt;Space out playlist downloads, and give playlists a screen of their own (v0.42.0)&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/pranjaltech/homebrew-tools/releases/download/scribe-v0.42.0/Scribe-0.42.0-aarch64.dmg" length="24018124" type="application/octet-stream" sparkle:edSignature="313bkah8Jo0xNbAC4EvFmHHZEIkjOk6LxUE3s/GUCP+MLmSPo4qw8DnlbwtApT2ZyucHBM/ptC/ShkYhIgWjCA=="></enclosure>
     </item>
-    <item>
-      <title>Scribe 0.41.1</title>
-      <pubDate>Wed, 23 Dec 2026 05:51:32 +0000</pubDate>
-      <sparkle:version>0.41.1</sparkle:version>
-      <sparkle:shortVersionString>0.41.1</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description>&lt;ul&gt;&lt;li&gt;Ask for Full Disk Access and the Keychain from Settings, and name macOS's block on browser cookies (v0.41.0)&lt;/li&gt;&lt;li&gt;Release Full Disk Access and Keychain settings (v0.41.1)&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/pranjaltech/homebrew-tools/releases/download/scribe-v0.41.1/Scribe-0.41.1-aarch64.dmg" length="23148457" type="application/octet-stream" sparkle:edSignature="17V9wDBIh/nVFsBSeyjhU2k0NRsDHPxX9IZJZdw7MUBkcLoObW73W0mVLR/pgDDnlOF4dy28FmgR+T+Mb1ScBQ=="></enclosure>
-    </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: e+X42hYhIb1nV3MoqetdxvK6UvutqOklf55fXfIzACf/s7v1wXjozyO6C2OhQRl4OS++iu/TkbAqGZ7znVLQAg==
-length: 4931
+edSignature: 2Dg9Q/LmLLIi+EtsKRsVm7FtADaa8DAR0f5kC37/Zfxg7zIzCrWJ35h0BTpbjcghdrZlzZ/T4wBJ8ZDIGSmfCQ==
+length: 4889
 -->
