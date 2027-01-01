@@ -5,6 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Scribe (beta)</title>
     <language>en</language>
     <item>
+      <title>Scribe 0.44.1</title>
+      <pubDate>Fri, 01 Jan 2027 14:52:40 +0000</pubDate>
+      <sparkle:version>0.44.1</sparkle:version>
+      <sparkle:shortVersionString>0.44.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description>&lt;ul&gt;&lt;li&gt;Bump yt-dlp to 2026.12.12 and raise the Python floor to 3.11&lt;/li&gt;&lt;li&gt;Install Deno with yt-dlp, so YouTube's JavaScript challenges can be solved (v0.44.1)&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/pranjaltech/homebrew-tools/releases/download/scribe-v0.44.1/Scribe-0.44.1-aarch64.dmg" length="25905123" type="application/octet-stream" sparkle:edSignature="wvUGM7+YMzcz9lI+5KSn0HnCZsZ2jr/1+IVWBL2C+zx3fqeYeMT0aQVkcOms022og1WcklYq8yyc63D4dtJmBQ=="></enclosure>
+    </item>
+    <item>
       <title>Scribe 0.44.0</title>
       <pubDate>Thu, 31 Dec 2026 07:21:29 +0000</pubDate>
       <sparkle:version>0.44.0</sparkle:version>
@@ -44,18 +54,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
       <description>&lt;ul&gt;&lt;li&gt;Mark a thumbnail review run finished only after its log line is written&lt;/li&gt;&lt;li&gt;Show, count and retry every failed video (v0.42.1)&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/pranjaltech/homebrew-tools/releases/download/scribe-v0.42.1/Scribe-0.42.1-aarch64.dmg" length="24016099" type="application/octet-stream" sparkle:edSignature="D9Xdr/f1eDENFFIbP7Ma8/wYv1NGW4tYg15tS8YBTfFfZhvxlZ0SdKCsDNt6YwSHxJkI8nQgo/J0LpvSV6RCBA=="></enclosure>
     </item>
-    <item>
-      <title>Scribe 0.42.0</title>
-      <pubDate>Sat, 26 Dec 2026 18:04:10 +0000</pubDate>
-      <sparkle:version>0.42.0</sparkle:version>
-      <sparkle:shortVersionString>0.42.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description>&lt;ul&gt;&lt;li&gt;Make honest thumbnail evals cheap: reuse pictures, low quality drafts, one model by default&lt;/li&gt;&lt;li&gt;Serve the desktop library list from the Cloud Function&lt;/li&gt;&lt;li&gt;Space out playlist downloads, and give playlists a screen of their own (v0.42.0)&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/pranjaltech/homebrew-tools/releases/download/scribe-v0.42.0/Scribe-0.42.0-aarch64.dmg" length="24018124" type="application/octet-stream" sparkle:edSignature="313bkah8Jo0xNbAC4EvFmHHZEIkjOk6LxUE3s/GUCP+MLmSPo4qw8DnlbwtApT2ZyucHBM/ptC/ShkYhIgWjCA=="></enclosure>
-    </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 2Dg9Q/LmLLIi+EtsKRsVm7FtADaa8DAR0f5kC37/Zfxg7zIzCrWJ35h0BTpbjcghdrZlzZ/T4wBJ8ZDIGSmfCQ==
-length: 4889
+edSignature: 1YtcCndnX8koMxFfJ1G3mBd2klrfpUr0gy5MJ1y5051miY5REGy0ue3j06dJh70sVSnap+dx7N97IRjKj48oCQ==
+length: 4787
 -->
